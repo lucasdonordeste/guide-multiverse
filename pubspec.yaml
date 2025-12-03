@@ -1,0 +1,58 @@
+name: multiverse_guide
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  cached_network_image: ^3.4.1
+  google_fonts: ^6.3.3
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.3.1
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/portal.png
+  android_12:
+    image: assets/images/portal.png
+    icon_background_color: "#000000"
+
+
+flutter:
+
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/images/app_icon.png"
+    background_color: "#0b1016"
+    theme_color: "#0b1016"
